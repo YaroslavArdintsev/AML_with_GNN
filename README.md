@@ -167,7 +167,7 @@ Check `manifest.json` for row counts and positive examples in each split.
 
 The preparation output directory must be empty or nonexistent.
 
-### 2. Обучение
+### 2. Training
 
 ```bash
 python run.py train --data artifacts/dataset --out artifacts/gnn --epochs 10 --batch-size 256 --depth 2 --fanout 4 --alert-rate 0.001
